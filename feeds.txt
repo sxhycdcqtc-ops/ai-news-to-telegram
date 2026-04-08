@@ -1,0 +1,2 @@
+https://blog.google/feed/
+https://openai.com/news/rss.xml
